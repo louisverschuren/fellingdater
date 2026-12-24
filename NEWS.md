@@ -2,7 +2,7 @@
 
 IMPROVEMENTS
 
-- `trs_crossdate()` is much faster (tens of times for one series against 20 or more references). Results are unchanged, apart from rounding differences below 1e-12. The progress bar now advances per test series.
+- `trs_crossdate()` is much faster (tens of times for one series against 20 or more references). Results are unchanged. The package now contains compiled code. The progress bar now advances per test series.
 
 BUG FIXES
 

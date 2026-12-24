@@ -18,5 +18,6 @@
 #' @importFrom rlang .data
 #' @importFrom stats spline
 #' @importFrom utils head
+#' @useDynLib fellingdater, .registration = TRUE
 ## usethis namespace: end
 NULL

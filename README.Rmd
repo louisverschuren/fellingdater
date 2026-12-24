@@ -55,6 +55,11 @@ or
 remotes::install_github("ropensci/fellingdater")
 ```
 
+The package contains compiled code. Installing it from GitHub therefore requires
+a C compiler: [Rtools](https://cran.r-project.org/bin/windows/Rtools/) on Windows
+or the [command line tools](https://mac.r-project.org/tools/) on macOS. The
+version on R-universe comes as a ready-made binary for both.
+
 ## Core functionality
 
 ### **Tree-ring series analysis (`trs_*` functions)**:
